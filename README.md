@@ -8,6 +8,8 @@ Through the MCP connection, your AI assistant can find the questions you lose to
 
 This repository documents the hosted server. The server itself runs at `https://app.searcherries.com/mcp/searcherries`; there is nothing to install or run locally.
 
+Listed in the [GitHub MCP Registry](https://github.com/mcp/com.searcherries/mcp) and the [official MCP Registry](https://registry.modelcontextprotocol.io/?search=searcherries) as `com.searcherries/mcp`. The GitHub listing is what the MCP Servers view in VS Code and GitHub Copilot read, so you can install it from there as well.
+
 ## Server
 
 | | |
@@ -16,7 +18,7 @@ This repository documents the hosted server. The server itself runs at `https://
 | Transport | Streamable HTTP |
 | Authentication | OAuth 2.1 with dynamic client registration; personal access tokens as a fallback |
 | Access | Read-only, limited to the projects of the account you sign in with |
-| Registry name | `com.searcherries/mcp` |
+| Registry name | `com.searcherries/mcp` ([GitHub MCP Registry](https://github.com/mcp/com.searcherries/mcp)) |
 
 ## Requirements
 
